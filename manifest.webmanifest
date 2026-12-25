@@ -1,0 +1,11 @@
+{
+  "name": "PROFIL PUSKESMAS — Dinkes Pegunungan Bintang",
+  "short_name": "Profil Puskesmas",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F9FAFB",
+  "theme_color": "#163A2B",
+  "lang": "id",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
